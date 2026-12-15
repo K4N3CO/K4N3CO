@@ -88,6 +88,7 @@
 * <a href="https://github.com/K4N3CO/JailBreak-Ai" style="text-decoration: none;"><b>JailBreak-Ai</b></a> - Ai Red-Teaming Suite
 * <a href="https://github.com/K4N3CO/PwnShop-Mobile" style="text-decoration: none;"><b>PwnShop-Mobile</b></a> - Mobile App Hacking/Game
 * <a href="https://github.com/K4N3CO/PWNNET-Toolkit" style="text-decoration: none;"><b>PWNNET-Toolkit</b></a> - Pentesting Toolkit
+* <a href="https://github.com/K4N3CO/Flipper-Zero-Pro-IR-Fuzzer" style="text-decoration: none;"><b>Flipper Zero Pro-IR</b></a> - Fuzzer & Bruteforcer  
         </pre>
       </div>
     </td>
